@@ -23,6 +23,12 @@ const paymentSchema = new mongoose.Schema({
     required: true,
     autopopulate: true,
   },
+  paymentMode: {
+    type: mongoose.Schema.ObjectId,
+    ref: 'PaymentMode',
+    required: true,
+    autopopulate: true,
+  },
   date: {
     type: Date,
     default: Date.now,
